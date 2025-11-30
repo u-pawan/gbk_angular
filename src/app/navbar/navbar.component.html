@@ -1,0 +1,40 @@
+<nav
+    class="fixed w-full z-50 transition-all duration-300 bg-[#fdfbf7]/90 backdrop-blur-sm py-4 border-b border-gray-100">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+        <a href="#home" class="text-3xl font-bold text-gray-800 flex items-center gap-2 group">
+            <!-- Simple Logo Icon -->
+            <svg class="w-8 h-8 text-orange-500 group-hover:rotate-12 transition-transform" viewBox="0 0 24 24"
+                fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 22H22L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2"
+                    stroke-linejoin="round" />
+                <path d="M12 6L12 18" stroke="white" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span class="handwritten tracking-wide">GBK Apparels</span>
+        </a>
+
+        <div class="hidden md:flex space-x-8 items-center">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#story" class="nav-link">Our Story</a>
+            <a href="#products" class="nav-link">Collection</a>
+            <a href="#custom" class="nav-link">Tailor Shop</a>
+            <a href="#contact" class="btn-nostalgia text-lg py-1 px-4 !text-base">Say Hello</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="md:hidden text-gray-600 focus:outline-none" (click)="toggleMobileMenu()"
+            [attr.aria-expanded]="isMobileMenuOpen">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                </path>
+            </svg>
+        </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div [class.hidden]="!isMobileMenuOpen"
+        class="md:hidden absolute top-full left-0 w-full bg-[#fdfbf7] border-b border-gray-200 p-4 flex flex-col space-y-4 shadow-lg">
+        <a href="#home" class="handwritten text-xl text-center" (click)="toggleMobileMenu()">Home</a>
+        <a href="#story" class="handwritten text-xl text-center" (click)="toggleMobileMenu()">Our Story</a>
+        <a href="#products" class="handwritten text-xl text-center" (click)="toggleMobileMenu()">Collection</a>
+        <a href="#custom" class="handwritten text-xl text-center" (click)="toggleMobileMenu()">Tailor Shop</a>
+    </div>
+</nav>

@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --paper-bg: #fdfbf7;
+    --brand-orange: #ff7e5f;
+    --brand-blue: #8fd3f4;
+    --brand-teal: #00b09b;
+    --text-gray: #4a5568;
+    --paper-texture: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--paper-bg);
+    background-image: var(--paper-texture);
+    color: var(--text-gray);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .handwritten {
+    font-family: 'Patrick Hand', cursive;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e0; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a0aec0; 
+}
+
+/* Floating Animation */
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes sway {
+    0% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+    100% { transform: rotate(-5deg); }
+}
+
+.float-anim { animation: float 6s ease-in-out infinite; }
+.sway-anim { animation: sway 4s ease-in-out infinite; }
+.delay-1 { animation-delay: 1s; }
+.delay-2 { animation-delay: 2s; }
+
+/* Blob Shapes */
+.blob {
+    position: absolute;
+    z-index: -1;
+    filter: blur(40px);
+    opacity: 0.6;
+}
+
+/* Card Styles */
+.nostalgia-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px -10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.nostalgia-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px -10px rgba(0,0,0,0.15);
+}
+.nostalgia-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 10px;
+    background: var(--brand-orange);
+    opacity: 0.8;
+}
+
+/* Navigation */
+.nav-link {
+    position: relative;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.25rem;
+    color: var(--text-gray);
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--brand-orange);
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Button */
+.btn-nostalgia {
+    background: var(--brand-orange);
+    color: white;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.5rem;
+    padding: 0.5rem 2rem;
+    border-radius: 50px 25px 50px 25px;
+    transition: all 0.3s ease;
+    box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+    border: 2px solid transparent;
+}
+.btn-nostalgia:hover {
+    transform: scale(1.05);
+    background: #ff6b4a;
+    box-shadow: 1px 1px 0px rgba(0,0,0,0.1);
+}
+.btn-outline {
+    background: transparent;
+    color: var(--text-gray);
+    border: 2px solid var(--text-gray);
+}
+.btn-outline:hover {
+    background: var(--text-gray);
+    color: white;
+}
+
+/* Doodle Borders */
+.doodle-border {
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    border: 2px solid var(--text-gray);
+}

@@ -1,0 +1,84 @@
+<section id="home" class="min-h-screen flex items-center justify-center relative pt-20 overflow-hidden">
+    <!-- Background Blobs -->
+    <div class="blob bg-orange-200 w-96 h-96 rounded-full top-0 -left-20 mix-blend-multiply"></div>
+    <div class="blob bg-blue-200 w-96 h-96 rounded-full bottom-0 -right-20 mix-blend-multiply delay-1"></div>
+
+    <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6 z-10 text-center md:text-left">
+            <div
+                class="inline-block px-4 py-1 rounded-full bg-orange-100 text-orange-600 font-semibold text-sm mb-2 transform -rotate-2">
+                EST. 2025
+            </div>
+            <h1 class="text-6xl md:text-7xl lg:text-8xl text-gray-800 leading-tight">
+                Fabrics that feel like a <span
+                    class="text-orange-500 underline decoration-wavy decoration-2">hug</span>.
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 font-medium max-w-lg mx-auto md:mx-0 leading-relaxed">
+                Remember the comfort of your favorite childhood t-shirt? We stitch that feeling into every piece of
+                clothing we make.
+            </p>
+            <div class="pt-4 flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+                <a href="#products" class="btn-nostalgia inline-block text-center">Explore Collection</a>
+                <a href="#story"
+                    class="btn-nostalgia btn-outline border-2 border-gray-400 text-gray-600 hover:text-white hover:bg-gray-400 bg-transparent inline-block text-center">Read
+                    Our Story</a>
+            </div>
+        </div>
+
+        <!-- Hero Illustration (SVG) -->
+        <div class="relative z-10 flex justify-center h-full">
+            <!-- SVG Clothesline Animation -->
+            <svg viewBox="0 0 500 400" class="w-full max-w-lg drop-shadow-xl" xmlns="http://www.w3.org/2000/svg">
+                <!-- Sky/Sun -->
+                <circle cx="400" cy="80" r="40" fill="#FFD700" opacity="0.8" class="animate-pulse" />
+
+                <!-- Clouds -->
+                <path d="M50 80 Q70 60 90 80 T130 80 T170 80" fill="none" stroke="white" stroke-width="20"
+                    stroke-linecap="round" opacity="0.8" class="float-anim" />
+                <path d="M300 120 Q320 100 340 120 T380 120" fill="none" stroke="white" stroke-width="15"
+                    stroke-linecap="round" opacity="0.6" class="float-anim delay-2" />
+
+                <!-- Rope -->
+                <path d="M20 100 Q 250 150 480 80" stroke="#718096" stroke-width="3" fill="none" />
+
+                <!-- Shirt Red -->
+                <g class="sway-anim origin-top" style="transform-origin: 120px 115px;">
+                    <path d="M120 115 L120 130" stroke="#718096" stroke-width="2" />
+                    <path d="M90 140 L110 130 L130 130 L150 140 L150 160 L130 150 L130 200 L110 200 L110 150 L90 160 Z"
+                        fill="#FC8181" stroke="#E53E3E" stroke-width="2" />
+                    <!-- Clip -->
+                    <rect x="117" y="112" width="6" height="10" rx="2" fill="#A0AEC0" />
+                </g>
+
+                <!-- Dress Blue -->
+                <g class="sway-anim origin-top delay-1" style="transform-origin: 250px 125px;">
+                    <path d="M250 125 L250 140" stroke="#718096" stroke-width="2" />
+                    <path d="M230 150 L250 140 L270 150 L280 210 Q250 220 220 210 Z" fill="#63B3ED" stroke="#3182CE"
+                        stroke-width="2" />
+                    <!-- Pocket -->
+                    <path d="M245 170 h10 v10 h-10 z" fill="#bee3f8" />
+                    <!-- Clip -->
+                    <rect x="247" y="122" width="6" height="10" rx="2" fill="#A0AEC0" />
+                </g>
+
+                <!-- Pants Green -->
+                <g class="sway-anim origin-top delay-2" style="transform-origin: 380px 105px;">
+                    <path d="M380 105 L380 120" stroke="#718096" stroke-width="2" />
+                    <path d="M360 120 H400 V160 L390 200 H370 V160 H390 V130 H370 V160 H350 V120 Z" fill="#68D391"
+                        stroke="#38A169" stroke-width="2" />
+                    <!-- Clip -->
+                    <rect x="377" y="102" width="6" height="10" rx="2" fill="#A0AEC0" />
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Wave Separator -->
+    <div class="absolute bottom-0 w-full leading-none">
+        <svg class="block w-full h-12 md:h-24 text-white" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="currentColor" fill-opacity="1"
+                d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,197.3C1248,171,1344,149,1392,138.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+            </path>
+        </svg>
+    </div>
+</section>

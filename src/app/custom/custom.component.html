@@ -1,0 +1,62 @@
+<section id="custom" class="py-24 bg-orange-50 relative overflow-hidden">
+    <!-- Background Tape Measure -->
+    <div
+        class="absolute top-0 w-full h-4 bg-yellow-300 border-y border-yellow-500 flex justify-between px-2 text-[10px] text-yellow-700 opacity-50">
+        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+    </div>
+
+    <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div class="order-2 md:order-1 relative">
+            <!-- Tailor SVG -->
+            <svg viewBox="0 0 400 300" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                <!-- Table -->
+                <rect x="50" y="200" width="300" height="10" fill="#8B4513" rx="2" />
+                <rect x="80" y="210" width="20" height="80" fill="#8B4513" />
+                <rect x="300" y="210" width="20" height="80" fill="#8B4513" />
+
+                <!-- Cloth Pile -->
+                <path d="M250 190 Q275 160 300 190 H320 Q295 150 250 180 Z" fill="#FC8181" />
+                <path d="M260 195 Q285 170 310 195 H330 Q305 160 260 185 Z" fill="#63B3ED" />
+
+                <!-- Scissors -->
+                <g transform="translate(100, 180) rotate(-15)">
+                    <circle cx="0" cy="0" r="8" stroke="#4A5568" stroke-width="2" fill="none" />
+                    <circle cx="20" cy="0" r="8" stroke="#4A5568" stroke-width="2" fill="none" />
+                    <path d="M5 5 L50 30" stroke="#718096" stroke-width="3" />
+                    <path d="M15 5 L50 -20" stroke="#718096" stroke-width="3" />
+                </g>
+
+                <!-- Text Bubble -->
+                <g class="float-anim delay-1">
+                    <path
+                        d="M150 50 Q150 30 170 30 H280 Q300 30 300 50 V100 Q300 120 280 120 H200 L180 140 L190 120 H170 Q150 120 150 100 Z"
+                        fill="white" stroke="#CBD5E0" stroke-width="2" />
+                    <text x="175" y="80" font-family="Patrick Hand" font-size="20" fill="#4A5568">Made just for</text>
+                    <text x="190" y="105" font-family="Patrick Hand" font-size="20" fill="#E53E3E">YOU!</text>
+                </g>
+            </svg>
+        </div>
+        <div class="order-1 md:order-2">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Your Imagination, Stitched.</h2>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                Just like those visits to the family tailor, we believe in the perfect fit. Want a specific color? A
+                special embroidery? Or a size that's uniquely yours?
+            </p>
+            <div class="bg-white p-8 rounded-xl doodle-border shadow-sm max-w-md">
+                <h4 class="text-xl handwritten font-bold text-orange-500 mb-4">Request Customization</h4>
+                <form [formGroup]="customForm" (ngSubmit)="onSubmit()" class="space-y-4">
+                    <input type="text" formControlName="name" placeholder="Your Name"
+                        class="w-full border-b-2 border-gray-200 p-2 outline-none focus:border-orange-400 bg-transparent font-handwritten transition-colors"
+                        [class.border-red-400]="customForm.get('name')?.invalid && customForm.get('name')?.touched">
+                    <input type="email" formControlName="email" placeholder="Email Address"
+                        class="w-full border-b-2 border-gray-200 p-2 outline-none focus:border-orange-400 bg-transparent font-handwritten transition-colors"
+                        [class.border-red-400]="customForm.get('email')?.invalid && customForm.get('email')?.touched">
+                    <textarea formControlName="message" placeholder="Tell us about your dream outfit..." rows="2"
+                        class="w-full border-b-2 border-gray-200 p-2 outline-none focus:border-orange-400 bg-transparent font-handwritten transition-colors"></textarea>
+                    <button type="submit" class="btn-nostalgia w-full mt-2" [disabled]="customForm.invalid">Send
+                        Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
